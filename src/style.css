@@ -1,0 +1,194 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1c33;
+  --surface: #12294a;
+  --surface-hover: #17304f;
+  --border: #2a3f5f;
+  --text: #fff;
+  --text-body: #e6e6e6;
+  --text-muted: #9db0cc;
+  --accent: #4da8ff;
+  --accent-warm: #ff8566;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+[hidden] {
+  display: none;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 64px 20px;
+}
+
+main {
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+}
+
+.avatar {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #222;
+  margin: 0 auto;
+  display: block;
+  object-fit: cover;
+  box-shadow: 0 0 0 3px var(--accent-warm);
+}
+
+/* Social icon row */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+nav a {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  color: var(--text);
+  border-radius: 50%;
+  text-decoration: none;
+  transition:
+    transform 0.15s,
+    background 0.15s;
+}
+
+nav a:hover {
+  background: var(--surface-hover);
+  color: var(--accent);
+  transform: scale(1.1);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--text);
+}
+
+nav svg {
+  width: 28px;
+  height: 28px;
+}
+
+.medium-mark {
+  font:
+    700 34px/1 Georgia,
+    "Times New Roman",
+    serif;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-top: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tabs button {
+  flex: 1;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: nowrap;
+  padding: 10px 6px;
+  cursor: pointer;
+}
+
+.tabs button[aria-selected="true"] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
+
+.tabs button:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: -2px;
+}
+
+/* Tab panels */
+.bio {
+  margin-top: 32px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--text-body);
+}
+
+.bio p + p {
+  margin-top: 12px;
+}
+
+.bio a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bio a:hover {
+  opacity: 0.75;
+}
+
+.bio .intro a {
+  color: var(--text);
+}
+
+.bio h2 {
+  font-size: 17px;
+  color: var(--accent-warm);
+  margin: 32px 0 8px;
+}
+
+.bio ul {
+  list-style: none;
+  text-wrap: balance;
+}
+
+.bio li + li {
+  margin-top: 8px;
+}
+
+.bio .cta {
+  margin-top: 12px;
+}
+
+.prompt {
+  margin-top: 16px;
+  padding: 14px 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+.nw {
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  nav a {
+    transition: none;
+  }
+}
