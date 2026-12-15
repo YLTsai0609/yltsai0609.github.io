@@ -26,6 +26,8 @@ npm run check    # format check + HTML lint + build (same as CI)
 Every push to `main` runs CI, builds `dist/`, and deploys it with GitHub Actions
 (`.github/workflows/deploy.yml`).
 
+Visual walkthrough of the workflows: [cicd_artifact](https://claude.ai/artifact/CedoJ84QrHxQWwu3CkStMi)
+
 ### First-time GitHub setup
 
 1. Create the repository on GitHub and push `main`.
@@ -45,6 +47,8 @@ Every push to `main` runs CI, builds `dist/`, and deploys it with GitHub Actions
 | `YLTsai0609.github.io` (this plan) | `https://yltsai0609.github.io/`      |
 | anything else, e.g. `site`         | `https://yltsai0609.github.io/site/` |
 | custom domain (see below)          | e.g. `https://yulongtsai.com/`       |
+
+GitHub Actions (CI and deploy runs): <https://github.com/YLTsai0609/yltsai0609.github.io/actions>.
 
 For a custom domain: buy it, add `public/CNAME` containing just the domain, point DNS at GitHub
 (`CNAME` record to `yltsai0609.github.io` for a subdomain such as `www`; `A` records to
