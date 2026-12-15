@@ -35,3 +35,14 @@ index.html ──(Vite build)──> dist/ ──(GitHub Actions)──> GitHub 
   - Jekyll 是 GitHub Pages 內建的靜態網站產生器：用 Markdown 寫文章，Jekyll 轉成 HTML。
   - 這個 repo 目前沒有用 Jekyll，而是用 Vite。如果之後要加部落格文章，可以考慮兩條路：
     導入 Jekyll，或者用 Vite 生態系的 Markdown 方案。
+
+## 4. RWD（響應式設計）
+
+- 詳細筆記：[rwd.md](rwd.md)
+- 筆記：
+  - RWD 就是 CSS：同一份 HTML/CSS 依螢幕寬度自動調整，不用做手機版和電腦版兩個網站。
+  - 這個網站已經是 RWD：有 viewport meta，外框用 `max-width: 480px`，尺寸用 `clamp()`，
+    排列用 `flex-wrap`。沒有寬度斷點（media query），因為單欄頁面不需要。
+  - 不用每個元素都改：在外框等少數關鍵位置設規則，裡面的元素就會跟著調整。
+  - 寫法原則：mobile-first、能縮放就不加斷點、斷點依內容決定。用 DevTools 從 320px 拖到 1440px 測試。
+  - Tailwind、Bootstrap 只是把 media query 包成 class 名稱。這個網站的規模用不到。
