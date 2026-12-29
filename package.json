@@ -17,8 +17,8 @@
     "check": "npm run format:check && npm run lint && npm run build"
   },
   "devDependencies": {
-    "html-validate": "11.29.0",
-    "prettier": "3.10.2",
-    "vite": "8.4.2"
+    "html-validate": "11.30.0",
+    "prettier": "3.10.3",
+    "vite": "8.4.6"
   }
 }
